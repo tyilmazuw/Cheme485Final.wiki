@@ -26,13 +26,83 @@ Side Reaction:                      Toluene + Methanol ⇋ Ethylbenzene + Water
 
 Below is the reaction data regarding the catalyst at different operating conditions.
 
-***
 
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/PR1.PNG)
 
 Figure 1: Operating condition data for the reaction of interest.
 
+Relative thermodynamic properties of all species involved in the process is tabulated below. Since the relative species are organic and aqueous at high temperature and pressure, thermodynamic packages to be used are UNIFAC/UNIQUAC for the ASPEN simulation. 
+
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/PR2.PNG)
+
+Figure 2: Thermodynamic Properties
+
+_It is also important to note that toluene and methanol forms a liquid azeotrope at 87 mol %._
+
+Notice that the relative volatility of styrene and ethylbenzene are relatively close to each other.
+
+* Normal BP of Styrene: 276.8 ०F/ 136 ०C
+* Normal BP of Ethylbenzene: 293 ०F/ 145 ०C
+
+This suggests either a multistep distillation process or some type of absorption/stripper method is needed. 
+
+Recycling excess methanol and toluene back into the feed should be considered. As such separating water from MeOH might become a priority since excess water can shift the reaction equilibrium to the left. Additionally, the cost of toluene is relatively high in comparison to our revenue from the styrene. 
+
+* Normal BP of Methanol: 148.5 ०F/ 64 ०C
+* Normal BP of Water: 212 ०F/100 ०C
+
+Large volatility suggests either flash separation or trayed-distillation is needed between MeOH and water. Making this choice is dependent upon whichever is less energetically intensive and economically feasible. Additionally, separating the initial product stream after gassing off the hydrogen can be done by a stripper. That is, seperate the stream into two bulk streams of water + methanol and styrene + ethylbenzene. 
+
+# 
+### Block Flow Diagram:
+
+As the problem statement asked for a proposed plant capacity of 300,000 metric tons of crude styrene produced per year, the material balance in the block flow diagram is based off of that. The following assumptions and statements were taken from the AIChE problem design data in order to complete the material balance:
+
+1. Impurities in purchased methanol and toluene are negligible.
+2. Water, ethylbenzene, and styrene recycled to the reactor feed are at small enough concentrations to pass through as inerts.
+3. Solubility of hydrogen is negligible in liquid phases.
+4. Except for methanol, negligible organics will partition in the liquid waste aqueous phase.
+5. The partition coefficient for methanol is 1.40 (ratio of mole fraction in the organic phase to mole fraction in the aqueous phase).
+6. Neglect water in the recycle methanol and neglect methanol losses.
+7. Negligible water will partition into the organic phase. (Thus, only methanol will partition into both organic and aqueous phases)
+
+Although the AIChE problem statement does mention aromatic phase separation specifications, they are not included in the BFD below as they are maximum wt % of undesired products in streams. Assume perfect separation for ethylbenzene. 
+
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/PR3.PNG)
+
+Figure 3: Generic block flow diagram of the proposed process.
+
+# 
+
+### Order Of Magnitude Cost Analysis:
+
+The costs of the species involved are as given in Table 8.4 of Turton:
+
+* $0.672/kg for MeOH (Raw Material)
+* $1.033/kg for Toluene (Raw Material)
+* $1.598/kg for Styrene (Main Product)
+* $1.268/kg for Ethylbenzene (Secondary Product)
+
+<pre>Profit = Cost of Product - Cost of Raw Material = ($1.268/kg + $1.598/kg) - ($0.672/kg + $1.033/kg) = $1.161/kg 
+                                              Profit = $1.161/kg
+</pre>
+
+Starting raw materials are less than the desired products indicating that the process could be profitable if optimized correctly. Toluene is the limiting reactant which is desirable as it is the more expensive reactant. The plant will include a recycle stream to minimize the cost of wasted methanol. 
+
+Additionally, the side reaction of toluene and methanol produces ethylbenzene. The ethylbenzene will have to be separated from the other non-polar organic product, styrene, to produce the high purity styrene product. The ethylbenzene product can be sold at $1.268/kg from Turton Table 8.4. 
+
+The cost of the primary wastewater treatment is given in Turton Table 8.3 as $41/1000 m3. The estimation of waste treatment costs by CAPCOST will likely exceed the actual cost given that the wastewater produced has no solids, is non-hazardous, and can easily be processed. 
+
 ***
+
+### References:
+
+American Institute of Chemical Engineers Student Chapter, “Student Contest Problem: 1985”, American Institute of Chemical Engineers, 1985.
+
+
+Richard T., Wallace B.W., Joseph A.S.,“Analysis, Synthesis, and Design of Chemical Processes”, Prentice Hall, 2012.
+
+
 
 
 
