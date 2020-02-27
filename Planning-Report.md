@@ -87,6 +87,10 @@ The costs of the species involved are as given in Table 8.4 of Turton:
                                               Profit = $1.161/kg
 </pre>
 
+Assuming 1000 kg/hr as a basis flowrate:
+
+1.161  $/kg * (1000 kg/hr) * (24 hr/day) * (365 day/yr) = $10,170,360 / year
+
 Starting raw materials are less than the desired products indicating that the process could be profitable if optimized correctly. Toluene is the limiting reactant which is desirable as it is the more expensive reactant. The plant will include a recycle stream to minimize the cost of wasted methanol. 
 
 Additionally, the side reaction of toluene and methanol produces ethylbenzene. The ethylbenzene will have to be separated from the other non-polar organic product, styrene, to produce the high purity styrene product. The ethylbenzene product can be sold at $1.268/kg from Turton Table 8.4. 
