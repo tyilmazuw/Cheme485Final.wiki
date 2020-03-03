@@ -22,6 +22,11 @@ Side Reaction:                      Toluene + Methanol ⇋ Ethylbenzene + Water
 </pre>
 
 #
+### Initial Kinetics Data:
+
+
+
+#
 ### Thermodynamic Data:
 
 Below is the reaction data regarding the catalyst at different operating conditions.
