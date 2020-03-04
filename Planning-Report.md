@@ -4,6 +4,8 @@
 
 _Takuma Okamoto, Ziqi Jiang, Joanne Wong, & Taner Yilmaz_
 
+Edited: Added Kinetics Data For Regrade
+
 #
 ### Abstract:
 
