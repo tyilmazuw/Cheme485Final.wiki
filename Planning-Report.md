@@ -26,8 +26,48 @@ Side Reaction:                      Toluene + Methanol ⇋ Ethylbenzene + Water
 
 From the AiChE 1985 Problem Statement the following kinetics experiments were performed:
 
-!()[https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/Kinetics.PNG]
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/Kinetics.PNG)
 
+Figure 1: Kinetics Data from 1985 Problem Statement
+
+We need to find a mode of the reaction rates that will fit this data provided in the table above. In ASPEN, the model we desire to use is an elementary rate model:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=r&space;=&space;kP_{Toluene}P_{Methanol}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?r&space;=&space;kP_{Toluene}P_{Methanol}" title="r = kP_{Toluene}P_{Methanol}" /></a>
+
+Where r is the rate of styrene formation (in the main reaction) or ethylbenzene formation (in the side reaction)
+k is the rate constant and P is the partial pressures of the reactants.
+
+k can be modeled from the Arrhenius equation:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=k=Ae^{\frac{-E_a}{RT}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?k=Ae^{\frac{-E_a}{RT}}" title="k=Ae^{\frac{-E_a}{RT}}" /></a>
+
+Where A is the Arrhenius constant and Ea is the activation energy for the reaction.
+
+We fit this data to determine A and Ea (The needed aspen input values) via the following equations:
+
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/Kinetics2.PNG)
+
+Figure 2: Overall Ea Calculation
+
+This is the overall (main reaction + side reaction) activation energy. The activation energy for each reaction can be round by multiplying by the yield of the reaction:
+
+Main Reaction:
+
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/Kinetics3.PNG)
+
+Side Reaction:
+
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/Kinetics4.PNG)
+
+Figures 3 & 4: Calculation of Ea for each reaction
+
+And the Arrhenius constants are calculated:
+
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/Kinetics5.PNG)
+
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/Kinetics6.PNG)
+
+Figures 5 & 6: Calculation of A for each reaction
 
 #
 ### Thermodynamic Data:
