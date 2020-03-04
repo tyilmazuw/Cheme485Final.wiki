@@ -24,6 +24,9 @@ Side Reaction:                      Toluene + Methanol ⇋ Ethylbenzene + Water
 #
 ### Initial Kinetics Data:
 
+From the AiChE 1985 Problem Statement the following kinetics experiments were performed:
+
+!()[https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/Kinetics.PNG]
 
 
 #
