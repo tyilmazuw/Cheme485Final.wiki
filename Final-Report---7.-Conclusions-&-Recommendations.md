@@ -1,1 +1,7 @@
-a
+### Conclusions & Recommendations:
+
+From the analysis of the Level II ASPEN simulation as well as the economic analysis of the predicted plant needed to produce 300,000 metric tons of crude styrene product in a year, it was determined that this new styrene production process was feasible both financially and realistically. The problem statement mentions the possibility of adding a recycle stream to improve reactor and plant yield for styrene but after simulating the Level II process in ASPEN, we were able to get better production of styrene without the recycle stream. Therefore, the economic analysis has been done without the presence of a recycle stream.
+
+Based on the flow rates of the different components calculated by the ASPEN simulation, an economic analysis was done to better understand the feasibility of the entire process. It was calculated that our annual cost of manufacturing is around $292 million and that a majority of the cost stems from the cost of raw materials, our predicted calculations for manufacturing costs align with industry data. Manufacturing costs have also been minimized by using the reactor product stream to heat up reactor feed. Compared to other costs, waste treatment is relatively small due to well separated streams. A cost that hasn’t been factored into our calculation would be separation and treatment of the off-gas by-product.
+
+Based on calculated annual manufacturing costs, we did a cash flow analysis on the process plant over ten years. 
