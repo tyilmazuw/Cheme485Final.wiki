@@ -8,9 +8,13 @@ Styrene is currently produced from an endothermic process, involving converting 
 4. Estimate the manufacturing cost.
 5. Using net present value as the economic indicator, estimate the after-tax profitability of the optimum process. Base the estimate on the following assumptions: 10 year life, 48% income tax, 7% inflation rate, 12% interest rate, and working capital as 20% of the manufacturing capital. Also assume the following sales values and product charges:
 
-Table 1.a: Assumed product and manufacturing charges.
+#
 
+**Table 1.a:** Assumed product and manufacturing charges.
 
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table1a.PNG)
+
+#
 
 
 
