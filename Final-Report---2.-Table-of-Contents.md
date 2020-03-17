@@ -7,4 +7,5 @@
 [5. Results](https://github.com/tyilmazuw/Cheme485Final/wiki/Final-Report---5.-Results)<br>
 [6. Discussion](https://github.com/tyilmazuw/Cheme485Final/wiki/Final-Report---6.-Discussion)<br>
 [7. Conclusions & Recommendations](https://github.com/tyilmazuw/Cheme485Final/wiki/Final-Report---7.-Conclusions-&-Recommendations)<br>
-[8. References & Appendix](https://github.com/tyilmazuw/Cheme485Final/wiki/Final-Report---8.-References-&-Appendix)<br>
+[8. References](https://github.com/tyilmazuw/Cheme485Final/wiki/Final-Report---8.-References)<br>
+[9. Appendix](https://github.com/tyilmazuw/Cheme485Final/wiki/Final-Report---9.-Appendix)<br>
