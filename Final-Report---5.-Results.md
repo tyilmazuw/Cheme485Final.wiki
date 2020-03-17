@@ -6,17 +6,17 @@ Figure 2, below showcases the final process flow diagram followed by its correla
 
 #
 
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Figure2.PNG)<br>
 **Figure 2:** Final process flow diagram obtained after a Level II process simulation.
-![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Figure2.PNG)
 
 #
 
-**Table 2:** Correlating stream table obtained for an ASPEN simulation.
+**Table 2:** Correlating stream table obtained for an ASPEN simulation.<br>
 
-![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table2-1-4.PNG)
-![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table2-5-8.PNG)
-![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table2-9-12.PNG)
-![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table2-13-15.PNG)
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table2-1-4.PNG)<br>
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table2-5-8.PNG)<br>
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table2-9-12.PNG)<br>
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table2-13-15.PNG)<br>
 
 #
 
@@ -35,7 +35,7 @@ In the AIChE problem statement, the following manufacturing costs are given in a
 
 #
 
-**Table 3:** Additional manufacturing costs given in the problem statement.
+**Table 3:** Additional manufacturing costs given in the problem statement.<br>
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table3.PNG) <br>
 *Note that K = thousands and M = millions.<br>
 **840 hrs/week total operating labor<br>
@@ -60,7 +60,7 @@ The FCI is based on the equipment cost as the grass roots costs is a function of
 
 #
 
-**Table 4:** Equipment Purchasing Summary
+**Table 4:** Equipment Purchasing Summary<br>
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table4.PNG)
 
 #
@@ -71,7 +71,7 @@ The cost of utilities (CUT) can be determined through Capcost by inputting the u
 
 #
 
-**Table 5:** Utilities Summary
+**Table 5:** Utilities Summary<br>
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table5.PNG)
 
 #
@@ -80,7 +80,7 @@ The cost of raw materials (CRM) and waste treatment (CWT) can be determined by u
 
 #
 
-**Table 6:** Raw Materials and Waste Treatment Expenses Annually
+**Table 6:** Raw Materials and Waste Treatment Expenses Annually<br>
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table6.PNG)
 
 #
@@ -92,7 +92,7 @@ The yearly revenue is the sum of all annual product sales. Styrene can be sold f
 
 #
 
-**Table 7:** Annual Revenue Breakdown
+**Table 7:** Annual Revenue Breakdown<br>
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table7.PNG)
 
 #
@@ -124,29 +124,29 @@ In year 10:
 
 #
 
-**Table 8:** Yearly Cash Flow and Revenue Breakdown.
+**Table 8:** Yearly Cash Flow and Revenue Breakdown.<br>
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table8.PNG)
 
 #
 
-![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Figure3.PNG)
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Figure3.PNG)<br>
 **Figure 3:** Annual Revenue Over 10 Years
 
 #
 
-![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Figure4.PNG)
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Figure4.PNG)<br>
 **Figure 4:** Annual Discounted Cash Flow Over 10 Years
 
 #
 
-![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Figure5.PNG)
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Figure5.PNG)<br>
 **Figure 5:** Cumulative Discounted Cash Flow Over 10 Years
 
 #### Note the NPV at Year 0 comes out to be $406M from this figure.
 
 #
 
-![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Figure6.PNG)
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Figure6.PNG)<br>
 **Figure 6:** Yearly Project Value Over 10 Years
 
 #
@@ -155,7 +155,7 @@ And for depreciation considerations: We used a MACRS 5-Year Depreciation model.
 
 #
 
-**Table 9:** MACRS Depreciation
+**Table 9:** MACRS Depreciation<br>
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table9.PNG)
 
 #
