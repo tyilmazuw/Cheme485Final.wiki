@@ -26,14 +26,19 @@ The problem statement assumes an equimolar feed mixture of methanol and toluene 
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/A2.PNG)<br>
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/A3.PNG)
 
+#
 
 ### B. Reaction Rate Pre-exponential Factor Calculations
 
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/B1.PNG)
 
+#
+
 ### C. ASPEN Flowsheet
 
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/C1.PNG)
+
+#
 
 ### D. ASPEN Stream Table
 
@@ -46,10 +51,14 @@ The problem statement assumes an equimolar feed mixture of methanol and toluene 
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/D7.PNG) <br>
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/D8.PNG) <br>
 
+#
+
 ### E. CAPCOST Spreadsheet
 
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/E1.PNG) <br>
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/E2.PNG) <br>
+
+#
 
 ### F. Cost of Operation Labor (COL) Calculation
 
