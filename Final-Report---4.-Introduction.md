@@ -12,9 +12,29 @@ Styrene is currently produced from an endothermic process, involving converting 
 
 **Table 1.a:** Assumed product and manufacturing charges.
 
-![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table1a.PNG)
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table1aremake.PNG)
 
 #
+
+It is also assumed that the onstream time is 100% (8,760 hours per year).
+
+The synthesis of styrene with the new reaction process is presented below.
+
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/IntroRxn.PNG)
+
+Reaction data regarding the catalyst at different operating conditions was also provided in the 1985 AIChE problem statement. It is important to notice that the data given was conducted under stoichiometric equimolar feed of toluene and methanol. As such, the final design process is to reflect equimolar feeds to be consistent with the given data.
+
+#
+
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Figure1.PNG)
+
+**Figure 1.a:** Operating condition data for the reaction of interest.
+
+#
+
+Assuming that the reaction kinetics follows an Arrhenius power law dynamic as shown in Eq 1 and 2. The reaction kinetics were calculated by using the data shown in Figure 1. Below are the tabulated properties that were used for the reaction simulation in ASPEN. Calculations for these parameters can also be found in the Appendix sections A and B.
+
+
 
 
 
