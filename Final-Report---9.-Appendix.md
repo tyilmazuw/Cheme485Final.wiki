@@ -55,6 +55,8 @@ The problem statement assumes an equimolar feed mixture of methanol and toluene 
 
 ### E. CAPCOST Spreadsheet
 
+The CAPCOST Spreadsheet is attached to the master branch as CAPCOST_2012.xlsx
+
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/E1.PNG) <br>
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/E2.PNG) <br>
 
