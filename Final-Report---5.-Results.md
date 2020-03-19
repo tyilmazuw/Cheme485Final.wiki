@@ -76,7 +76,7 @@ The cost of utilities (CUT) can be determined through Capcost by inputting the u
 
 #
 
-The cost of raw materials (CRM) and waste treatment (CWT) can be determined by using the flow rates of the raw materials and waste and their prices. The product charges were given in the problem statement and listed again in Table 1.a while the cost of raw materials is given in Table 3 above. The itemized raw material and waste treatment costs are outlined in Table 6. The total raw material cost is $230M/yr and the total waste treatment cost is $644K/yr.
+The cost of raw materials (CRM) and waste treatment (CWT) can be determined by using the flow rates of the raw materials and waste and their prices. The product charges were given in the problem statement and listed again in Table 1.a while the cost of raw materials is given in Table 3 above. The itemized raw material and waste treatment costs are outlined in Table 6. The total raw material cost is $230M/yr and the total waste treatment cost is $644K/yr. The catalyst used in the PBR said to be non-fouling and non-deactivating in the problem statement, for this reason the catalyst was lumped into the equipment cost of the reactor because it is assumed to be a one-time purchase.
 
 #
 
