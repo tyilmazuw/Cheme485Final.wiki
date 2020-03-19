@@ -7,3 +7,5 @@
 
 3. R. Turton, Analysis, synthesis, and design of chemical processes. Upper Saddle River, New Jersey: Pearson Education International, 2018. 
 
+4. E. C. Carlson, “Don’t Gamble With Physical Properties For Simulations,” Chemical Engineering Progress, Oct. 1996.
+
