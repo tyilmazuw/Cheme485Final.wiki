@@ -162,8 +162,6 @@ Summing all of the cash flows to make a cumulative discounted cash flow diagram 
 
 The NPV is defined as the value of the last year's cumulative discounted cash flow value. The NPV after-tax profit is found to be $406M for this project. 
 
-#
-
 And for depreciation considerations: We used a MACRS 5-Year Depreciation model. The Table below shows the depriciation used in the calculation of the discounted cash flow.
 
 #
