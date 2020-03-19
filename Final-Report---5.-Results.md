@@ -111,7 +111,7 @@ The cost of waste treatment (CWT) is also low, indicating a high degree of separ
 
 Data for Calculations: 
 * Cost of land = $1,250,000
-* Annual interest rate = 0.1
+* Annual interest rate = 0.10
 * Working capital = $22,800,000
 * FCI = $8,820,000
 * Salvage value = $515,080
@@ -122,10 +122,16 @@ Over a 10 year period, assuming the estimated revenue and the estimated cost of 
 In year 10: 
 * Add back the capital cost + salvage
 
+The yearly non-discounted cash flow is shown below, this is the first step to calculating after-tax net profitability. In year 0 the FCI and WC are subtracted, years 1-10 have the plant running with revenue from selling styrene and ethylbenzene. The manufacturing costs are subtracted from the revenue to get $120M annually. On year 10 we salvage the plant for land and plant value.
+
 #
 
 **Table 8:** Yearly Cash Flow and Revenue Breakdown.<br>
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table8.PNG)
+
+#
+
+Graphing the data from the cash flow in Table below yields the cash flow diagram shown below.
 
 #
 
@@ -134,8 +140,16 @@ In year 10:
 
 #
 
+Using a P/F discount with 10% interest rate, and 48% income tax the discounted cash flow diagram is as shown below.
+
+#
+
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Figure4.PNG)<br>
 **Figure 4:** Annual Discounted Cash Flow Over 10 Years
+
+#
+
+Summing all of the cash flows to make a cumulative discounted cash flow diagram is shown below.
 
 #
 
@@ -146,12 +160,11 @@ In year 10:
 
 #
 
-![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Figure6.PNG)<br>
-**Figure 6:** Yearly Project Value Over 10 Years
+The NPV is defined as the value of the last year's cumulative discounted cash flow value. The NPV after-tax profit is found to be $406M for this project. 
 
 #
 
-And for depreciation considerations: We used a MACRS 5-Year Depreciation model.
+And for depreciation considerations: We used a MACRS 5-Year Depreciation model. The Table below shows the depriciation used in the calculation of the discounted cash flow.
 
 #
 
