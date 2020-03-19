@@ -170,3 +170,12 @@ And for depreciation considerations: We used a MACRS 5-Year Depreciation model. 
 ![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/Table9.PNG)
 
 #
+
+Further, the DCFROR is calculated by finding the interest rate that sets the NPV = 0. This interest rate was found to be 2.4 as shown in the figure below.
+
+#
+
+![](https://github.com/tyilmazuw/Cheme485Final/blob/master/Images/FinalReport/DCFROR.PNG)
+**Figure 6:** DCFROR Calculation
+
+#
